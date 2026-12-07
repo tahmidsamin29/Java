@@ -1,0 +1,3 @@
+    // static{
+        //     balance=200;
+        // }
